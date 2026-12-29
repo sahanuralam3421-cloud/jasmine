@@ -1,0 +1,114 @@
+{
+  "version": 3,
+  "entryNodeId": "Q1",
+  "nodes": [
+    {
+      "id": "Q1",
+      "type": "runaway_no",
+      "x": 81,
+      "y": -53,
+      "text": "Can I ask you a question?",
+      "on_yes": "Q2",
+      "on_no": "RUNAWAY"
+    },
+    {
+      "id": "Q2",
+      "type": "yes_no",
+      "x": 294,
+      "y": 160,
+      "text": "Can I call you Jasmine without Jas?",
+      "on_yes": "Q2.1",
+      "on_no": "Q3"
+    },
+    {
+      "id": "Q2.1",
+      "type": "yes_no",
+      "x": 594,
+      "y": 104,
+      "text": "Are you sure I can call you mine?",
+      "on_yes": "Q2.2",
+      "on_no": "Q3"
+    },
+    {
+      "id": "Q2.2",
+      "type": "yes_no",
+      "x": 860,
+      "y": 70,
+      "text": "I want you to be my wife and be by my side. Do you agree?",
+      "on_yes": "YES",
+      "on_no": "Q3"
+    },
+    {
+      "id": "Q3",
+      "type": "yes_no",
+      "x": 593,
+      "y": 378,
+      "text": "Are you into someone?",
+      "on_yes": "Q10",
+      "on_no": "Q3.1"
+    },
+    {
+      "id": "Q3.1",
+      "type": "yes_no",
+      "x": 846,
+      "y": 487,
+      "text": "Is there any possibility I could be that person?",
+      "on_yes": "Q12",
+      "on_no": "Q4"
+    },
+    {
+      "id": "Q4",
+      "type": "note_skip",
+      "x": 1157,
+      "y": 488,
+      "text": "What could I do to win you over?",
+      "on_yes": "YES",
+      "on_no": "END"
+    },
+    {
+      "id": "YES",
+      "type": "none",
+      "x": 1837,
+      "y": 130,
+      "text": "Thank you, Jasmine.    ami tomake jalaton korbo na tomar upor bojha hoie daabo na , kintu tomake amar valo lage onek  ki ki valo lage kneo valo lage seta onek boro list , ami tomake biye korte chai tumi raji  thakle ami tomar bari lok pathiye debo , kintu tar age amra nijera kotha bolle valo hoi  obosso tumijodi chaw tobei , kintu ami chaibo  tumi chaw  amar  bapare kono prosno thakle kichu janar thakle  tumi next time app open korbe  abar question change hoie jabe ba call ba sms  ja kichui korte paro tomar jonne rasta khola , thank u for now  the gallary is yours ",
+      "on_yes": "",
+      "on_no": ""
+    },
+    {
+      "id": "END",
+      "type": "single_next",
+      "x": 1570,
+      "y": 533,
+      "text": "Take your time. Whenever you change your mind, just tap Yes.",
+      "on_yes": "YES",
+      "on_no": ""
+    },
+    {
+      "id": "Q10",
+      "type": "note_skip",
+      "x": 869,
+      "y": 306,
+      "text": "who is he .  i have to know  everything please dont  avoid me its  depend on me and my family ",
+      "on_yes": "Q11",
+      "on_no": "Q4"
+    },
+    {
+      "id": "Q11",
+      "type": "note_skip",
+      "x": 1168,
+      "y": 226,
+      "text": "what is his name please give me details  and picture also , dont worry  i will do nothing and  will not tell anyone ",
+      "on_yes": "",
+      "on_no": "Q4"
+    },
+    {
+      "id": "Q12",
+      "type": "yes_no",
+      "x": 1153,
+      "y": 672,
+      "text": "dont u like me ? dont u want to talk with me ? if u want to talk me then tap on  yes ",
+      "on_yes": "END",
+      "on_no": "YES"
+    }
+  ]
+}
